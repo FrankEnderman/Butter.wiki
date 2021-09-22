@@ -1,0 +1,1 @@
+Trinity is a new kernel launched on 19 September 2021. It de-bloated the OS and added cool new features.
